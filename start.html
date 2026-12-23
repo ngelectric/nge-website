@@ -108,22 +108,17 @@ body{
 
 /* ── BODY: owner + CTAs (bottom on mobile, right on desktop) ── */
 .card-body{
-  padding:28px 24px 24px;
+  padding:24px;
   display:flex;
   flex-direction:column;
 }
 
 /* IDENTITY (owner) */
 .identity{
-  margin-bottom:20px;
+  text-align:center;
+  margin-bottom:16px;
   padding-bottom:18px;
   border-bottom:1px solid var(--border);
-}
-.amber-bar{
-  width:28px;
-  height:2px;
-  background:var(--amber);
-  margin-bottom:10px;
 }
 .owner-name{
   font-size:17px;
@@ -140,7 +135,7 @@ body{
 .credential{
   font-size:11px;
   color:var(--muted);
-  line-height:1.7;
+  line-height:1.9;
 }
 .credential a{
   color:var(--green);
@@ -392,7 +387,6 @@ const NGE = {
 
     <!-- OWNER IDENTITY -->
     <div class="identity">
-      <div class="amber-bar"></div>
       <p class="owner-name" id="ownerName"></p>
       <p class="owner-title" id="ownerTitle"></p>
       <p class="credential" id="credential"></p>
@@ -545,8 +539,7 @@ document.getElementById('tagline')
 document.getElementById('ownerName').textContent = NGE.owner;
 document.getElementById('ownerTitle').textContent = NGE.ownerTitle;
 document.getElementById('credential')
-  .innerHTML = NGE.license +
-  ' &nbsp;·&nbsp; ' + NGE.area;
+  .innerHTML = NGE.license + '<br>' + NGE.area;
 
 /* Trust badges */
 document.getElementById('badgeLicense')
