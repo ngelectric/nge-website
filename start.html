@@ -347,8 +347,7 @@ const NGE = {
         </span>
         C-10 Licensed
       </a>
-      <a class="trust-badge" id="badgeBond"
-        target="_blank" rel="noopener">
+      <span class="trust-badge" id="badgeBond">
         <span class="trust-dot">
           <svg viewBox="0 0 24 24" fill="none"
             stroke="#f59e0b" stroke-width="2.5"
@@ -356,8 +355,8 @@ const NGE = {
             <polyline points="20 6 9 17 4 12"/>
           </svg>
         </span>
-        Fully Insured
-      </a>
+        General Liability Insured
+      </span>
       <a class="trust-badge" id="badgeBBB"
         target="_blank" rel="noopener">
         <span class="trust-dot">
@@ -544,8 +543,7 @@ document.getElementById('credential')
 /* Trust badges */
 document.getElementById('badgeLicense')
   .href = NGE.cslb;
-document.getElementById('badgeBond')
-  .href = NGE.bond;
+/* badgeBond is a plain span — no href needed */
 document.getElementById('badgeBBB')
   .href = NGE.bbb;
 document.getElementById('badgeReview')
