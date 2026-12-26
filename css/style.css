@@ -1203,3 +1203,13 @@ a.proj-link:hover .proj-card { transform: translateY(-4px); box-shadow: 0 12px 3
     grid-template-columns: repeat(2,1fr) !important;
   }
 }
+
+/* Chatbase on small screens: bubble only, no auto message popup */
+@media (max-width: 768px) {
+  #chatbase-message-bubbles {
+    display: none !important;
+  }
+  #chatbase-bubble-button {
+    bottom: 78px !important;
+  }
+}
