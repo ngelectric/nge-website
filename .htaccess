@@ -1,0 +1,4 @@
+# Old rebates page is gone. Send leftover URLs to panel upgrades.
+Redirect 301 /rebates.html /services/panel-upgrades.html
+Redirect 301 /rebates /services/panel-upgrades.html
+Redirect 301 /rebates/ /services/panel-upgrades.html
