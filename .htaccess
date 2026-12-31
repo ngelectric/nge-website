@@ -1,3 +1,10 @@
+# Send www to the bare domain so Google sees one version of every page.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.newgroundelectric\.com(:[0-9]+)?$ [NC]
+RewriteRule ^ https://newgroundelectric.com%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
 # Old rebates page is gone. Send leftover URLs to panel upgrades.
 Redirect 301 /rebates.html /services/panel-upgrades.html
 Redirect 301 /rebates /services/panel-upgrades.html
