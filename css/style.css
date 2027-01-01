@@ -1,7 +1,8 @@
-/* Logo Size Fix */
+/* Logo Size Fix — Heritage shield is taller than it is wide */
 .nav-logo {
-    height: 56px !important;
+    height: 58px !important;
     width: auto !important;
+    max-width: none !important;
     display: block !important;
     object-fit: contain !important;
 }
@@ -63,7 +64,7 @@ section { padding: 64px 0; }
 /* ── Nav (matches HTML: header > .container > nav.nav > [.nav-logo + ul.nav-links + a.nav-cta]) ── */
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; gap: 16px; position: relative; }
 .nav > a:first-child { flex-shrink: 0; display: flex; align-items: center; text-decoration: none; }
-.nav-logo { height: 44px; width: auto; max-width: 140px; object-fit: contain; display: block; }
+.nav-logo { height: 58px; width: auto; max-width: none; object-fit: contain; display: block; }
 .header .container { padding-top: 10px; padding-bottom: 10px; }
 /* Legacy text logo (fallback) */
 .logo-mark { color: var(--amber); }
@@ -270,6 +271,7 @@ section { padding: 64px 0; }
 .footer { background: var(--green-dark); color: rgba(255,255,255,0.78); padding: 60px 20px 28px; }
 .footer-grid { display: grid; grid-template-columns: 1fr; gap: 40px; max-width: 1200px; margin: 0 auto 40px; }
 .footer .logo,.footer-logo { font-family: var(--font-head); color: var(--white); font-size: 20px; font-weight: 700; margin-bottom: 14px; display: block; }
+.footer-logo-img { height: 88px; width: auto; display: block; margin: 0 0 12px; object-fit: contain; }
 .footer-brand p { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.6); margin-bottom: 10px; }
 .footer-emergency { background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.25); border-radius: 6px; padding: 10px 14px; font-size: 13px; font-weight: 600; color: var(--amber); margin: 14px 0 8px; display: flex; align-items: center; gap: 8px; }
 .footer-emergency svg { width: 16px; height: 16px; stroke: var(--amber); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
@@ -536,7 +538,7 @@ section { padding: 64px 0; }
   flex-shrink: 0;
 }
 .nav-logo {
-  height: 46px;
+  height: 58px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -770,7 +772,8 @@ section { padding: 64px 0; }
   .header-cta { display: none; }
   .hamburger { display: flex; }
   .brand-tag { display: none; }
-  .header-inner { height: 60px; }
+  .header-inner { height: 64px; }
+  .nav-logo { height: 50px !important; }
 }
 @media (max-width: 768px) {
   .sticky-text-btn {
