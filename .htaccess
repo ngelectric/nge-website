@@ -9,3 +9,7 @@ RewriteRule ^ https://newgroundelectric.com%{REQUEST_URI} [R=301,L,NE]
 Redirect 301 /rebates.html /services/panel-upgrades.html
 Redirect 301 /rebates /services/panel-upgrades.html
 Redirect 301 /rebates/ /services/panel-upgrades.html
+
+# Retired area page. Send leftover URLs to Murrieta.
+RedirectMatch 301 ^/areas/lake-elsinore\.html$ /areas/murrieta.html
+RedirectMatch 301 ^/areas/lake-elsinore/?$ /areas/murrieta.html
