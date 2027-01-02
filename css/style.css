@@ -276,7 +276,7 @@ section { padding: 64px 0; }
 .footer-emergency { background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.25); border-radius: 6px; padding: 10px 14px; font-size: 13px; font-weight: 600; color: var(--amber); margin: 14px 0 8px; display: flex; align-items: center; gap: 8px; }
 .footer-emergency svg { width: 16px; height: 16px; stroke: var(--amber); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 .footer-col h4 { font-family: var(--font-head); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber); margin-bottom: 16px; }
-.footer-col a,.footer-col p { display: block; font-size: 14px; line-height: 2.1; color: rgba(255,255,255,0.65); transition: color var(--transition); }
+.footer-col a,.footer-col p,.footer-col li { display: block; font-size: 14px; line-height: 2.1; color: rgba(255,255,255,0.65); transition: color var(--transition); }
 .footer-col a:hover { color: var(--amber); }
 .social-links { display: flex; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
 .social-link { display: flex; align-items: center; gap: 7px; font-size: 14px; color: rgba(255,255,255,0.65); font-weight: 500; transition: color var(--transition); }
