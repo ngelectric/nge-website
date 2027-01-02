@@ -13,3 +13,7 @@ Redirect 301 /rebates/ /services/panel-upgrades.html
 # Retired area page. Send leftover URLs to Murrieta.
 RedirectMatch 301 ^/areas/lake-elsinore\.html$ /areas/murrieta.html
 RedirectMatch 301 ^/areas/lake-elsinore/?$ /areas/murrieta.html
+
+# Retired area page. Send leftover URLs to Escondido.
+RedirectMatch 301 ^/areas/fallbrook\.html$ /areas/escondido.html
+RedirectMatch 301 ^/areas/fallbrook/?$ /areas/escondido.html
